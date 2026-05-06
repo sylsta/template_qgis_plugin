@@ -1,0 +1,37 @@
+[general]
+name=Template Qgis Plugin
+
+category=Plugin
+hasProcessingProvider=False
+
+description=Extends QGIS with revolutionary features that every single GIS end-users was expected (or not)!
+about=This plugin is a revolution!
+    line2
+
+description[fr]=Extends QGIS with revolutionary features that every single GIS end-users was expected (or not)!
+about[fr]=This plugin is a revolution!
+    line2
+
+icon=resources/images/default_icon.png
+tags=topic1,topic2
+
+# credits and contact
+author=Firstname LASTNAME
+email=qgis@company.com
+homepage=https://gitlab.huma-num.fr/sthery/template-qgis3-plugin/
+repository=https://gitlab.huma-num.fr/sthery/template-qgis3-plugin/
+tracker=https://gitlab.huma-num.fr/sthery/template-qgis3-plugin/~/issues/
+
+# QGIS context
+deprecated=False
+experimental=True
+plugin_dependencies=
+qgisMinimumVersion=3.40
+qgisMaximumVersion=4.99
+
+
+# versioning
+version=0.1.1
+changelog=
+    1.1 (2026-04-23)
+        - initial commit
