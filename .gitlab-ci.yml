@@ -1,6 +1,6 @@
 stages:
   - github_sync
-  - crowdin
+#  - crowdin
 
 variables:
   GIT_SUBMODULE_STRATEGY: none
