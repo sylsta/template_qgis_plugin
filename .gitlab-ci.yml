@@ -20,7 +20,7 @@ sync_with_github:
     - git config --global user.name "GitLab CI"
   script:
     - git clone --mirror https://gitlab.huma-num.fr/sthery/template-qgis3-plugin.git
-    - cd OsmAnd_bridge.git
+    - cd template-qgis3-plugin.git
     - git remote set-url --push origin git@github.com:sylsta/template_qgis_plugin.git
     - git push --mirror
 
