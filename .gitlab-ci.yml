@@ -25,6 +25,7 @@ sync_with_github:
     - git remote set-url --push origin git@github.com:sylsta/template_qgis_plugin.git
     - git push --mirror
 
+
 ##crowdin_upload:
 # stage: crowdin
 # image: node:20
